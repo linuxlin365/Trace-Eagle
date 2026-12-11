@@ -39,4 +39,4 @@ macOS：由于应用尚未通过 Apple 公证，首次打开若被拦截，需�
 看到全是密文：说明解密未生效，请检查证书安装状态（针对代理模式），或改用“指定程序抓包/应用层取明文”。
 
 HTTP/3 缺失：HTTP/3 基于 UDP，普通代理无法捕获，需使用网卡抓包模式配合解密。
-TraceEagle(NJJK4CUZ5CE6JBFWCBKV4P6TJI)
+TraceEagle(PFGWLP3XRCRBQYMWTE7VPPRVUI)
